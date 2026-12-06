@@ -1,0 +1,11 @@
+{
+  "name": "quote-joke-generator",
+  "version": "1.0.0",
+  "description": "Генератор цитат и шуток с интеграцией открытых API",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
