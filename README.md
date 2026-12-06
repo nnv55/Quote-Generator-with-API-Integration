@@ -1,6 +1,6 @@
 # Генератор цитат (Quote Generator with API Integration)
 
-
+# Figma: https://www.figma.com/design/GTNF549elnWlXcJxvtcys9/Untitled?node-id=0-1&t=wnSpx2sNdK7GL4A0-1
 
 Веб-приложение, которое показывает случайные цитаты вместе с авторами, получая данные из открытых API. Проект написан на чистых HTML, CSS и JavaScript, без фреймворков и сборщиков.
 
