@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Генератор цитат с интеграцией открытых API. Цитаты на русском языке, без повторов, с копированием и избранным." />
+  <title>Генератор цитат</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Генератор цитат</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" id="generator" aria-label="Генератор цитат" aria-busy="false">
+      <div id="status" class="status" role="status" hidden></div>
+
+      <blockquote id="text" class="text is-placeholder" aria-live="polite">Нажмите «Новая цитата», чтобы получить первую цитату.</blockquote>
+      <p id="author" class="author" hidden></p>
+
+      <div class="actions">
+        <button type="button" id="btn-new" class="btn btn-primary">Новая цитата</button>
+        <button type="button" id="btn-copy" class="btn" disabled>Копировать</button>
+        <button type="button" id="btn-fav" class="btn" disabled aria-pressed="false">☆ В избранное</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="fav-title">
+      <div class="fav-head">
+        <h2 id="fav-title">Избранное</h2>
+        <button type="button" id="btn-clear-fav" class="link" hidden>Очистить всё</button>
+      </div>
+      <p id="fav-empty" class="empty">Здесь появятся цитаты, которые вы отметите звёздочкой.</p>
+      <ul id="fav-list" class="fav-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Учебный проект · Колледж Алатоо · группа CSC-25</p>
+      <p>Данные: <a href="https://dummyjson.com/docs/quotes" target="_blank" rel="noopener">DummyJSON</a> (цитаты)</div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
